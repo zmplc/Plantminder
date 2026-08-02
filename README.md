@@ -10,5 +10,5 @@ un nome e tenere traccia dello stato di annaffiatura di ciascuna, con indicatori
 segnalano se una pianta è stata annaffiata di recente, se è in ritardo o se non è mai stata
 annaffiata.
 
-L'app invia inoltre notifiche push per ricordare le annaffiature ed è presente una sezione di
-analytics con statistiche relative al giardino dell'utente, se attivo il piano pro.
+L'app invia inoltre notifiche push per ricordare le annaffiature e offre un piano Pro che sblocca
+funzionalità aggiuntive, tra cui una sezione Analytics con statistiche dedicate al proprio giardino.
