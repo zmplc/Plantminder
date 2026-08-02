@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Plantminder</string>
+
+    <!-- Icone -->
+    <attr name="home" format="reference"/>
+    <attr name="calendar" format="reference"/>
+    <attr name="potted_plant" format="reference"/>
+    <attr name="profile" format="reference"/>
+    <attr name="arrow_back" format="reference"/>
+    <attr name="arrow_forward" format="reference"/>
+    <attr name="elimina" format="reference"/>
+    <attr name="aiuto" format="reference"/>
+    <attr name="modifica" format="reference"/>
+    <attr name="cambiopassword" formato="reference"/>
+    <attr name="attivazione_codice" formato="reference"/>
+    <attr name="star" formato="reference"/>
+    <attr name="analytics" formato="reference"/>
+    <attr name="logout" format="reference"/>
+
+    <!-- Piani -->
+    <string name="piano_free">🌱 Piano Free</string>
+    <string name="piante_free">✔️ Massimo 5 piante nel giardino</string>
+    <string name="notifiche_free">✔️ Notifiche per le annaffiature</string>
+    <string name="lista_piante_free">❌ Lista delle piante limitata</string>
+    <string name="grafici_free">❌ No grafici e statistiche sul tuo giardino</string>
+
+    <string name="piano_pro">🌟 Piano Pro</string>
+    <string name="piante_pro">✔️ Piante illimitate</string>
+    <string name="notifiche_pro">✔️ Notifiche per le annaffiature</string>
+    <string name="lista_piante_pro">✔️ Lista delle piante completa</string>
+    <string name="grafici_pro">✔️ Grafici e statistiche sul tuo giardino</string>
+    <string name="futuro_pro">✔️ Funzioni premium future</string>
+
+    <string name="piano_free_profilo">🌱 Free</string>
+    <string name="piano_pro_profilo">🌟 Pro</string>
+
+    <string name="popup_piano_pro_plantlist">Pianta disponibile nella versione PRO 🌟</string>
+
+    <!-- Analytics -->
+    <string name="analytics_pianta">🌱</string>
+    <string name="analytics_acqua">💧</string>
+    <string name="analytics_alert">⚠️</string>
+    <string name="analytics_success">🎉</string>
+    <string name="analytics_green_heart">💚</string>
+    <string name="analytics_casa">🏠</string>
+    <string name="analytics_esterno">🪴</string>
+    <string name="analytics_giardino">🌻</string>
+    <string name="analytics_orto">🥕</string>
+    <string name="analytics_posizioni_piante">📍 Dove sono le tue piante</string>
+    <string name="analytics_grafico_annaffiature">📈 Annaffiature settimanali</string>
+    <string name="analytics_top_piante_annaffiate">🌿 Piante più curate questo mese</string>
+    <string name="analytics_top_piante_annaffiate_format">%d. %s – %d %s</string> <!-- formato per stringa -->
+    <string name="analytics_salute_giardino">💚 Salute del giardino</string>
+
+</resources>
