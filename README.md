@@ -20,3 +20,18 @@ L'app invia inoltre notifiche push per ricordare le annaffiature e offre un pian
 funzionalità aggiuntive, tra cui una sezione Analytics con statistiche dedicate al proprio giardino.
 
 ## Funzionalità principali
+
+- **Autenticazione** via email/password o Google Sign-In (con Firebase Auth + Firebase UI)
+- **Catalogo piante** con scheda dettagliata per ognuna
+- **Giardino personale** con le piante aggiunte dall'utente, rinominabili ed eliminabili
+- **Tracciamento delle annaffiature** con stato visivo (da annaffiare / annaffiata / in ritardo)
+- **Profilo utente** con gestione della password e dell'account
+- **Analytics** per il monitoraggio della salute del giardino
+
+## Setup del progetto
+
+1. Apri il progetto in Android Studio
+2. Aggiunti il tuo file `google-services.json` per la configurazione di Firebase nella cartella `app/`
+3. Sincronizza gradle e avvia l'app su emulatore o dispositivo fisico
+
+**Nota:** senza progetto Firebase configurato, la registrazione e il login degli utenti non funzioneranno.
