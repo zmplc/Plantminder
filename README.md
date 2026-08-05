@@ -6,7 +6,7 @@ Programmazione Mobile, che aiuta gli utenti nella gestione e nella cura del prop
 <div align="center">
   <img src="screenshots/lista-piante.png" width="200"/>
   <img src="screenshots/dettaglio-pianta.png" width="200"/>
-  <img src="screenshots/analytics1.png.png" width="200"/>
+  <img src="screenshots/analytics1.png" width="200"/>
 </div>
 
 ## Descrizione
