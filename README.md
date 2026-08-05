@@ -31,7 +31,7 @@ funzionalità aggiuntive, tra cui una sezione Analytics con statistiche dedicate
 ## Setup del progetto
 
 1. Apri il progetto in Android Studio
-2. Aggiunti il tuo file `google-services.json` per la configurazione di Firebase nella cartella `app/`
+2. Aggiungi il tuo file `google-services.json` per la configurazione di Firebase nella cartella `app/`
 3. Sincronizza gradle e avvia l'app su emulatore o dispositivo fisico
 
 **Nota:** senza progetto Firebase configurato, la registrazione e il login degli utenti non funzioneranno.
