@@ -25,6 +25,7 @@
         <item name="aiuto">@drawable/ic_aiuto</item>
         <item name="cambiopassword">@drawable/ic_cambiopassword</item>
         <item name="logout">@drawable/ic_logout</item>
+        <item name="attivazione_codice">@drawable/ic_attivazione_codice</item>
         <item name="analytics">@drawable/ic_analytics</item>
     </style>
 
