@@ -7,6 +7,7 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.core.graphics.toColorInt
+import androidx.core.content.ContextCompat
 import android.graphics.Color
 import com.github.mikephil.charting.data.PieEntry
 import com.github.mikephil.charting.data.PieDataSet
@@ -179,6 +180,10 @@ class AnalyticsFragment : Fragment() {
             valueFormatter = IntValueFormatter() // per mostrare solo numeri interi
         }
 
+        // In base al tema il testo dei grafici cambia colore
+        val coloreTesto = ContextCompat.getColor(requireContext(), R.color.testo_grafico)
+        dataSet.valueTextColor = coloreTesto
+
         binding.annaffiatureLineChart.apply {
             data = LineData(dataSet)
             description.isEnabled = false
@@ -192,12 +197,14 @@ class AnalyticsFragment : Fragment() {
                 granularity = 1f    // fa salti di 1
                 isGranularityEnabled = true
                 setLabelCount(5, true)
+                textColor = coloreTesto
             }
 
             xAxis.apply {
                 valueFormatter = IndexAxisValueFormatter(listOf("Lun","Mar","Mer","Gio","Ven","Sab","Dom"))
                 granularity = 1f
                 position = XAxis.XAxisPosition.BOTTOM
+                textColor = coloreTesto
             }
 
             animateX(800)
