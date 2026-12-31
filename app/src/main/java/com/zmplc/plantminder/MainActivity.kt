@@ -19,6 +19,7 @@ import android.Manifest
 import androidx.core.app.ActivityCompat
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
+import androidx.work.ExistingPeriodicWorkPolicy
 import java.util.concurrent.TimeUnit
 import com.zmplc.plantminder.databinding.ActivityMainBinding
 
@@ -54,7 +55,14 @@ class MainActivity : AppCompatActivity() {
         val request = PeriodicWorkRequestBuilder<NotificationWorker>(24, TimeUnit.HOURS)
             .build()
 
-        WorkManager.getInstance(this).enqueue(request)
+        //WorkManager.getInstance(this).enqueue(request)
+
+        // Con enqueueUniquePeriodicWork elimino il worker duplicato che mandava la stessa notifica quando si cambiava tema
+        WorkManager.getInstance(this).enqueueUniquePeriodicWork(
+            "controllo_annaffiature",
+            ExistingPeriodicWorkPolicy.KEEP,
+            request
+        )
 
         WorkManager.getInstance(this)
             .getWorkInfoByIdLiveData(request.id)
