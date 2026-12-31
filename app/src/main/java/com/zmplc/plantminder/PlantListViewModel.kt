@@ -73,6 +73,7 @@ class PlantListViewModel : ViewModel() {
                             is String -> raw.toIntOrNull() ?: 0
                             else -> 0
                         },
+                        isPro = doc.getBoolean("isPro") ?: false
                     )
                 }
                 _plants.value = list

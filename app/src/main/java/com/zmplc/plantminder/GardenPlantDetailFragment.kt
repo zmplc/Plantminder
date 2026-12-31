@@ -153,9 +153,9 @@ class GardenPlantDetailFragment : Fragment() {
     }
 
     fun pulisciLogVecchi(userId: String, plantId: String) {
-        // Dopo 30 giorni dall'inserimento del log lo elimino perché ormai non è più utilizzabile ai fini dell'applicazione
+        // Dopo 31 giorni dall'inserimento del log lo elimino perché ormai non è più utilizzabile ai fini dell'applicazione
         val limite = Calendar.getInstance().apply {
-            add(Calendar.DAY_OF_YEAR, -30)
+            add(Calendar.DAY_OF_YEAR, -31)
         }.time
 
         val ref = db.collection("garden")
@@ -164,7 +164,7 @@ class GardenPlantDetailFragment : Fragment() {
             .document(plantId)
             .collection("wateringLogs")
 
-        ref.whereLessThan("timestamp", limite)
+        ref.whereLessThan("date", limite)
             .get()
             .addOnSuccessListener { snapshot ->
                 snapshot.documents.forEach { it.reference.delete() }
